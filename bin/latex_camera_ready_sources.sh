@@ -31,12 +31,13 @@ readonly STEPS=(
 )
 
 step_copy_sources() {
-    mkdir -p "$PROCESSED"/{tikz,algs,tabs}
-    cp tikz/tikz_*.pdf "$PROCESSED/tikz"
+    mkdir -p "$PROCESSED"/{tikz,algs,tabs,figures}
+    cp tikz/tikz_*.pdf "$PROCESSED/tikz/"
     cp algs/alg*.tex "$PROCESSED/algs/"
     cp tabs/tab*.tex "$PROCESSED/tabs/"
     # cp -r ext_data/ "$PROCESSED"
-    # cp -r figures/ "$PROCESSED"
+    cp -r figures/ "$PROCESSED/"
+    cp *.cls "$PROCESSED" # for class files
     cp "$MAIN"*.bib "$PROCESSED"
 }
 
