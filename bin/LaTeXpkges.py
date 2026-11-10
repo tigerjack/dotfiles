@@ -11,7 +11,7 @@ import subprocess
 import random
 import argparse
 from glob import glob
-from multiprocessing import Pool
+from multiprocessing import get_context
 
 
 def get_basename(s):
@@ -316,7 +316,9 @@ if __name__ == '__main__':
         return results
 
     if parallel:
-        pool = Pool()
+        # fork: the workers need the globals defined under __main__, which
+        # forkserver, the default since Python 3.14, does not run
+        pool = get_context("fork").Pool()
         for args in enumerate(occurences):
             pool.apply_async(process_occ, (args,), callback=log_result)
         pool.close()
