@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "deny": [
+  "Read(//**/private)",
+  "Read(//**/private/**)",
+  "Read(//**/.private)",
+  "Read(//**/.private/**)",
+  "Edit(//**/private/**)",
+  "Edit(//**/.private/**)",
+  "Edit(./.claude/settings.json)",
+  "Edit(~/.claude/settings.json)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": true
+  },
+  "modelSettings": {
+    "claude-sonnet-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "theme": "auto",
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "environment": [
+      "### User-specific",
+      "**Primary use of Claude Code**: software development",
+      "**Org-specific CLIs**: None configured"
+    ]
+  }
+}
