@@ -46,6 +46,7 @@
 - /Learning/**
 - /PersonalDevelopment/
 - /Videos/
+- /VirtualMachines-boxes/
 # University stuff
 - /University/UniSannio/
 - /University/PoliMi/Master/Courses/Done/Cryptography/Rec/**
