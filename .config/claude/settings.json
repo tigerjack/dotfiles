@@ -13,16 +13,16 @@
       "Edit(~/.claude/settings.local.json)"
     ]
   },
+  "model": "opus",
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": true
+  },
   "sandbox": {
     "enabled": true,
     "failIfUnavailable": true,
     "allowUnsandboxedCommands": false
   },
-  "model": "opus",
   "effortLevel": "xhigh",
-  "enabledPlugins": {
-    "pyright-lsp@claude-plugins-official": true
-  },
   "theme": "auto",
   "agentPushNotifEnabled": true,
   "autoMode": {
@@ -32,5 +32,10 @@
       "**Primary use of Claude Code**: software development",
       "**Org-specific CLIs**: None configured"
     ]
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
   }
 }
