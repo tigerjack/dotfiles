@@ -71,12 +71,11 @@ rm -rf ~/.rbenv   # only if step 2 says it holds nothing you need
 
 ## Follow-up: fresh installs
 
-`docs/POST-INSTALL.md` (in the "terminals" section) still clones oh-my-zsh into
-`~/.oh-my-zsh` and p10k into its `custom/themes`. Both are wrong now. Replace
-them with:
+- [x] `docs/POST-INSTALL.md` "terminals" section: replaced the oh-my-zsh and
+      p10k clones with `yay -S oh-my-zsh-git zsh-theme-powerlevel10k-git`;
+      added rbenv and ruby-build to "others"
+- [ ] Commit it
 
-```sh
-yay -S oh-my-zsh-git zsh-theme-powerlevel10k-git
-```
-
-When everything is done, delete this file (`docs/temp/` is gitignored).
+When everything is done, remove this file with
+`dotfiles_mgmt rm docs/temp/omz-migration.md` (it's force-tracked despite the
+`temp/` ignore rule).
