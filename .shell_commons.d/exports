@@ -112,7 +112,7 @@ fi
 
 ## rbenv, alternative to RVM
 # However, considering that I'll not use ruby so often, ...
-myArrayPath="$myArrayPath $HOME/.rbenv/bin"
+# myArrayPath="$myArrayPath $HOME/.rbenv/bin"
 # eval "$(rbenv init -)"
 
 # chtsh
