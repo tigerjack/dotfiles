@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: list_git_repos.sh
-# 
-#         USAGE: ./list_git_repos.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 20/09/2025 16:28
-#      REVISION:  ---
-#===============================================================================
+# Export every git repo under a folder, with its remotes, as JSON.
 
 set -o nounset                              # Treat unset variables as an error
 # Usage: list_git_repos.sh <vc_folder> > repos.json   (restore with restore_git_repos.sh)

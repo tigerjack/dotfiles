@@ -1,22 +1,6 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: zathura_store.sh
-# 
-#         USAGE: ./zathura_store.sh 
-# 
-#   DESCRIPTION: Store all the files opened by zathura in a temporary file,
-#		 in order for you to restore all the files later.
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 04/10/2024 10:39
-#      REVISION:  ---
-#===============================================================================
+# Save the command lines of the open zathura windows (except the one emacs spawns)
+# to $XDG_CACHE_HOME/zathura/zathura_session; reopen them with zathura_session_restore.sh.
 
 set -o nounset                              # Treat unset variables as an error
 mkdir -p "$XDG_CACHE_HOME/zathura"

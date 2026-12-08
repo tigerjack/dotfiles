@@ -1,21 +1,22 @@
 # ~/bin
 
-`~/bin`, `~/bin/gui` and `~/bin/games` are on PATH (set in `~/.shell_commons.d/exports`).
+`~/bin` and its `git/`, `latex/`, `gui/` and `games/` dirs are on PATH (set in `~/.shell_commons.d/exports`).
 `lib/` is not: it holds files that get sourced, not run.
+Each script starts with a comment saying what it does.
 
-## ~/bin: command-line tools
-
-**LaTeX**
+## latex/
 - `latex_camera_ready_sources.sh`: builds the camera-ready sources and PDF of a paper (calls the next three via PATH)
 - `latex_redacted.py`: deletes `\deleted{…}` and unwraps `\redacted{…}`
 - `LaTeXpkges.py`: removes `\usepackage`s the output doesn't need (compiles each variant and compares the pages)
 - `biblatex_check.py`: checks .bib entries for missing fields and inconsistent names
-- `git-latexdiff.sh`, `git-latexdiff-driver.sh`: latexdiff as a git diff tool or driver
+- `git-latexdiff.sh`, `git-latexdiff-driver.sh`: latexdiff as a git diff tool or driver (the 25c_ASIACRYPT repo calls the driver by absolute path)
 - `texcount` and `de-macro` come from TeX Live and are not kept here
 
-**Git**
+## git/
 - `git-status-rec.sh`: `git status -s` for every repo under the current dir
 - `list_git_repos.sh <dir> > repos.json` and `restore_git_repos.sh repos.json <dir>`: export repos and their remotes, then re-clone them
+
+## ~/bin: everything else
 
 **Files and system**
 - `my_rsync.sh <server> <root>`: rsyncs the current project, excluding what `my_rsync_filter.txt` lists

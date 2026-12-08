@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: generate_config.sh
-# 
-#         USAGE: ./generate_config.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 11/02/2025 19:49
-#      REVISION:  ---
-#===============================================================================
+# Render the *.template configs (sway, user-dirs) with envsubst and symlink the per-host variants (waybar).
 
 set -o nounset                              # Treat unset variables as an error
 set -euo pipefail

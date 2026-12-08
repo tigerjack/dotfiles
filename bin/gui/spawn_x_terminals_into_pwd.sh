@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: spawn_x_terminals_into_pwd.sh
-# 
-#         USAGE: ./spawn_x_terminals_into_pwd.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 08/03/2019 19:19
-#      REVISION:  ---
-#===============================================================================
+# Open N terminals (default 1) in the current directory. Usage: spawn_x_terminals_into_pwd.sh [N]
 
 set -o nounset                              # Treat unset variables as an error
 # check https://stackoverflow.com/a/2013589/2326627 or https://unix.stackexchange.com/a/122848/85082 for this syntax

@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: toggle_touchpad.sh
-# 
-#         USAGE: ./toggle_touchpad.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 11/08/2020 16:49
-#      REVISION:  ---
-#===============================================================================
+# Toggle the touchpad on/off in sway (bound to XF86TouchpadToggle).
 
 set -o nounset                              # Treat unset variables as an error
 touchpad_name="1267:12529:ELAN1206:00_04F3:30F1_Touchpad"

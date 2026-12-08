@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: sway_window_switch.sh
-# 
-#         USAGE: ./sway_window_switch.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 08/02/2022 10:29
-#      REVISION:  ---
-#===============================================================================
+# Focus a sway window picked from a wofi list.
 
 set -o nounset                              # Treat unset variables as an error
 swaymsg -t get_tree |

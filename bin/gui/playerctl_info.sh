@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: playerctl_info.sh
-# 
-#         USAGE: ./playerctl_info.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 11/08/2020 10:58
-#      REVISION:  ---
-#===============================================================================
+# Show the artist and title playing in spotify/spotifyd in a notification.
 
 set -o nounset                              # Treat unset variables as an error
 artist=""

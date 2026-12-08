@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: random_note.sh
-# 
-#         USAGE: ./random_note.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 06/21/2022 10:12
-#      REVISION:  ---
-#===============================================================================
+# Print a random chord (root note + Maj/Min/7), for practice.
 
 set -o nounset                              # Treat unset variables as an error
 NOTES=(A A# Bb B C C# Db D D# Eb E F F# Gb G G# Ab)

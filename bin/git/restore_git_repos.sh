@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: restore_git_repos.sh
-# 
-#         USAGE: ./restore_git_repos.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 20/09/2025 16:31
-#      REVISION:  ---
-#===============================================================================
+# Re-clone the repos listed by list_git_repos.sh and re-add their other remotes.
 
 set -o nounset                              # Treat unset variables as an error
 # Usage: restore_git_repos.sh <repos.json> <vc_folder>   (list made by list_git_repos.sh)

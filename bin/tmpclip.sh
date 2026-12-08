@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: tmpclip.sh
-# 
-#         USAGE: ./tmpclip.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 10/01/2020 11:11
-#      REVISION:  ---
-#===============================================================================
+# Dump the clipboard into /tmp/xclipfile and print that path.
 
 set -o nounset                              # Treat unset variables as an error
 FILE=/tmp/xclipfile

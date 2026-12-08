@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: colorpick.sh
-# 
-#         USAGE: ./colorpick.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 10/03/2021 15:56
-#      REVISION:  ---
-#===============================================================================
+# Pick a pixel on screen (slurp + grim) and print its color as #rrggbb.
 
 set -o nounset                              # Treat unset variables as an error
 # Taken from https://www.reddit.com/r/wayland/comments/fbhiez/color_picker_eyedropper_on_wayland/
