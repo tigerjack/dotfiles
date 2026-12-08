@@ -34,7 +34,7 @@
 - /eBooks/AudioBooks/
 - /Music/
 - /Microsoft Teams Chat Files/
-- /StandaloneSW/
+- /StandaloneSw/
 - /Pictures/
 - /Poker/
 - /Phone&simila/
