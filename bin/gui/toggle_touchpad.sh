@@ -1,14 +1,29 @@
-#!/bin/sh
-id=$(xinput | grep PS/2 | awk '{print $6}' |  xinput | grep PS/2 | awk '{print $6}' | sed -e 's#.*=\(\)#\1#')
-TOUCH_ENABLED=$(xinput list-props "$id" | grep Device\ Enabled | awk '{ print $4 }')
-if [ "$TOUCH_ENABLED" = 0 ]; then
-    notify-send -t 2000 -u low "touchpad" "touch enabled"
-    xinput set-prop "$id" "Device Enabled" 1
-elif [ "$TOUCH_ENABLED" = 1 ]; then
-    notify-send -t 2000 -u low "touchpad" "touch disabled"
-    xinput set-prop "$id" "Device Enabled" 0
+#!/bin/bash - 
+#===============================================================================
+#
+#          FILE: toggle_touchpad.sh
+# 
+#         USAGE: ./toggle_touchpad.sh 
+# 
+#   DESCRIPTION: 
+# 
+#       OPTIONS: ---
+#  REQUIREMENTS: ---
+#          BUGS: ---
+#         NOTES: ---
+#        AUTHOR: YOUR NAME (), 
+#  ORGANIZATION: 
+#       CREATED: 11/08/2020 16:49
+#      REVISION:  ---
+#===============================================================================
+
+set -o nounset                              # Treat unset variables as an error
+touchpad_name="1267:12529:ELAN1206:00_04F3:30F1_Touchpad"
+status=$(swaymsg -t get_inputs | grep $touchpad_name -A 6 | grep send_events | cut -d ":" -f 2 | cut -d "," -f 1)
+echo "$status"
+if [[ $status == *"enabled"* ]]; then
+    next_status="disabled"
 else
-    echo "Could not get touchpad status from xinput"
-    exit 1
+    next_status="enabled"
 fi
-exit 0
+swaymsg input "$touchpad_name" events "$next_status"

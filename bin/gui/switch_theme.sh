@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 set -o nounset                              # Treat unset variables as an error
 
 switchto="${1:-def}"

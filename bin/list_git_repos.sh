@@ -18,18 +18,9 @@
 #===============================================================================
 
 set -o nounset                              # Treat unset variables as an error
+# Usage: list_git_repos.sh <vc_folder> > repos.json   (restore with restore_git_repos.sh)
 
-#!/usr/bin/env bash
-# Usage: ./export-git-repos.sh vc > repos.json
-# vc = folder containing all git projects
-
-#!/usr/bin/env bash
-# Usage: ./export-git-repos.sh vc > repos.json
-
-#!/usr/bin/env bash
-# Usage: ./export-git-repos.sh vc > repos.json
-
-BASE_DIR="$1"
+BASE_DIR="${1:-}"
 [[ -z "$BASE_DIR" ]] && { echo "Usage: $0 <vc_folder>"; exit 1; }
 
 echo "["

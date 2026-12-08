@@ -1,8 +1,7 @@
 ## External defined functions
-source ~/bin/bash_git_prompt.sh
-source ~/bin/bash_gpush_pop.sh
+source ~/.git-prompt.sh
 # source ~/bin/bash_remote_jupyter.sh
-source ~/bin/bash_complete_alias.sh
+source ~/bin/lib/bash_complete_alias.sh
 # Autojump must be sourced here if you want to use it in subshells also (f.e. 
 # when launching a subshell from ranger)
 source /etc/profile.d/autojump.bash #Arch

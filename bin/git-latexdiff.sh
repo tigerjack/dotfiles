@@ -1,9 +1,9 @@
 #!/bin/bash - 
 #===============================================================================
 #
-#          FILE: zulu_umount.sh
+#          FILE: git-latexdiff.sh
 # 
-#         USAGE: ./zulu_umount.sh 
+#         USAGE: ./git-latexdiff.sh 
 # 
 #   DESCRIPTION: 
 # 
@@ -13,21 +13,17 @@
 #         NOTES: ---
 #        AUTHOR: YOUR NAME (), 
 #  ORGANIZATION: 
-#       CREATED: 09/11/2018 11:34
+#       CREATED: 06/06/2025 13:35
 #      REVISION:  ---
 #===============================================================================
 
 set -o nounset                              # Treat unset variables as an error
+# git-latexdiff: Wrapper for git external diff tool using latexdiff
 
-u=$(zuluCrypt-cli -L)
+old="$1"
+new="$2"
 
-while read -r line; do
-    if [ -z "$line" ]
-    then
-	a=$line #bogus line
-    else
-	a=$(echo "$line" | awk '{print $1}')
-        echo "Trying to close $a"
-	zuluCrypt-cli -q -d "$a"
-    fi
-done <<< "$u"
+# Output latexdiff directly to terminal with LaTeX markers
+latexdiff --flatten --encoding=UTF-8 "$old" "$new"
+
+

@@ -18,10 +18,9 @@
 #===============================================================================
 
 set -o nounset                              # Treat unset variables as an error
-#!/usr/bin/env bash
-# Usage: ./restore-git-repos.sh repos.json vc
-LIST_FILE="$1"
-BASE_DIR="$2"
+# Usage: restore_git_repos.sh <repos.json> <vc_folder>   (list made by list_git_repos.sh)
+LIST_FILE="${1:-}"
+BASE_DIR="${2:-}"
 
 [[ -z "$LIST_FILE" || -z "$BASE_DIR" ]] && { echo "Usage: $0 <repos.json> <vc>"; exit 1; }
 

@@ -1,4 +1,4 @@
-##!/usr/bin/env bash
+#!/usr/bin/env bash
 
 # From https://herbort.me/posts/automatically-cleaning-pacman-and-yay-cache-in-arch-linux/
 

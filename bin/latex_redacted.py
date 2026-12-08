@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Remove text inside \deleted macro{}, flatten text inside \redacted{} macro.
+r"""Remove text inside \deleted macro{}, flatten text inside \redacted{} macro.
 Useful when submitting a camera ready.
 """
 import argparse
@@ -70,7 +70,7 @@ def elaborate(args):
 def main():
     parser = argparse.ArgumentParser(
         prog="latex_redacted",
-        description="Remove text inside \deleted, flatten text inside \redacted",
+        description=r"Remove text inside \deleted, flatten text inside \redacted",
     )
 
     # parser.add_argument("filenames", nargs="+", help="One or more filenames")
