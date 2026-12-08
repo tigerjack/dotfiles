@@ -12,8 +12,8 @@ fi
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 # Path to your Oh My Zsh installation.
-export ZSH="$HOME/.oh-my-zsh"
-# export ZSH="/usr/share/oh-my-zsh"
+# export ZSH="$HOME/.oh-my-zsh"
+export ZSH="/usr/share/oh-my-zsh"
 
 # Path to your Oh My Zsh installation.
 # ZSH=/usr/share/oh-my-zsh/
@@ -33,7 +33,7 @@ fi
 # Uncomment one of the following lines to change the auto-update behavior
 # zstyle ':omz:update' mode disabled  # disable automatic updates
 # zstyle ':omz:update' mode auto      # update automatically without asking
-zstyle ':omz:update' mode reminder  # just remind me to update when it's time
+zstyle ':omz:update' mode disabled  # just remind me to update when it's time
 
 # Uncomment the following line to change how often to auto-update (in days).
 # zstyle ':omz:update' frequency 13
@@ -85,7 +85,7 @@ done
 unset file
 
 source $ZSH/oh-my-zsh.sh
-
+source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 
 autoload -Uz compinit
 if [[ -n $ZSH_COMPDUMP ]]; then

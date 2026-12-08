@@ -10,9 +10,6 @@
 [submodule ".config/kitty/kitty_grab"]
 	path = .config/kitty/kitty_grab
 	url = https://github.com/yurikhan/kitty_grab.git
-[submodule ".oh-my-zsh"]
-	path = .oh-my-zsh
-	url = "https://github.com/ohmyzsh/ohmyzsh.git "
 [submodule ".config/vim/bundle/Vundle.vim"]
 	path = .config/vim/bundle/Vundle.vim
 	url = https://github.com/VundleVim/Vundle.vim.git
