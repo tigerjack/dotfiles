@@ -316,8 +316,7 @@ bindsym $sup+Ctrl+d exec notify-send "def: $(copyq clipboard)"   "$(trans -e goo
 # clipman
 # bindsym $sup+Shift+i exec clipman pick -t wofi
 
-#bindsym $sup+Ctrl+p exec playerctl_info.sh
-bindsym $sup+Ctrl+p exec spotify_info.sh
+bindsym $sup+Ctrl+p exec playerctl_info.sh
 
 bindsym $sup+Ctrl+R exec obs-cli --password malaka recording toggle
 # Color picker, copy to clipboard

@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: zathura_session_restore.sh
-# 
-#         USAGE: ./zathura_session_restore.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 04/10/2024 11:00
-#      REVISION:  ---
-#===============================================================================
+# Reopen the zathura windows saved by zathura_session_save.sh.
 
 set -o nounset                              # Treat unset variables as an error
 while read -r cmd; do

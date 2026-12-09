@@ -1,0 +1,40 @@
+#!/bin/bash - 
+# Export every git repo under a folder, with its remotes, as JSON.
+
+set -o nounset                              # Treat unset variables as an error
+# Usage: list_git_repos.sh <vc_folder> > repos.json   (restore with restore_git_repos.sh)
+
+BASE_DIR="${1:-}"
+[[ -z "$BASE_DIR" ]] && { echo "Usage: $0 <vc_folder>"; exit 1; }
+
+echo "["
+
+first_repo=true
+find "$BASE_DIR" -type d -name ".git" | while read -r gitdir; do
+    repo_dir=$(dirname "$gitdir")
+    rel_path="${repo_dir#$BASE_DIR/}"
+
+    # Skip if it's not a valid git repository
+    if ! git -C "$repo_dir" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+        continue
+    fi
+
+    # Collect all remotes into JSON
+    remotes=()
+    while read -r name url _; do
+        [[ -z "$name" || -z "$url" ]] && continue
+        remotes+=("\"$name\":\"$url\"")
+    done < <(git -C "$repo_dir" remote -v | awk '!seen[$0]++ {print $1, $2, $3}')
+
+    remotes_json="{}"
+    if [[ ${#remotes[@]} -gt 0 ]]; then
+        remotes_json="{$(IFS=,; echo "${remotes[*]}")}"
+    fi
+
+    [[ "$first_repo" = true ]] && first_repo=false || echo ","
+    echo "  {\"path\":\"$rel_path\",\"remotes\":$remotes_json}"
+done
+
+echo "]"
+
+

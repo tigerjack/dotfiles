@@ -1,3 +1,4 @@
+#!/bin/bash
 source ~/.env_global
 export WINEPREFIX="$MDIR_LINUX_DATA/wines/wine64c"
 export WINEARCH=win64

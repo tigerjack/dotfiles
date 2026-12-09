@@ -78,12 +78,15 @@ pacman -S \
 ## terminals
 ```sh
 pacman -S \
-    kitty
+    kitty \
     ttf-font-awesome \
-    ttf-fira-code \
+    ttf-fira-code
 
-git clone https://github.com/ohmyzsh/ohmyzsh.git ~/.oh-my-zsh
-git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k"
+# AUR, e.g. with yay. Both install under /usr/share, which is where
+# .zshrc expects them (oh-my-zsh updates come through yay, not `omz update`)
+yay -S \
+    oh-my-zsh-git \
+    zsh-theme-powerlevel10k-git
 ```
 
 for themes
@@ -137,6 +140,7 @@ restore_git_repos.sh repos.json .
 - syncthing
 - git projects wip
 - pyenv (and virtualenv plugin)
+- rbenv and ruby-build (pacman)
 
 
 # Other useful things to do

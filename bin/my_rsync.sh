@@ -1,18 +1,6 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: rsync.sh
-# 
-#         USAGE: ./rsync.sh <SERVER_NAME> <SERVER_ROOT_DIR>
-# 
-#   DESCRIPTION: Utility to synchronize files to server using rsync_filter.txt.
-#                It is meant to be executed directly from your project root 
-#                directory.
-# 
-#        AUTHOR: Simone Perriello
-#  ORGANIZATION: 
-#       CREATED: 30/04/2025 14:31
-#===============================================================================
+# Rsync the current project dir to <server>:<root>/, skipping what my_rsync_filter.txt excludes.
+# Run it from the project root. Usage: my_rsync.sh <server> <server_root_dir> [filter_file]
 
 set -o nounset                              # Treat unset variables as an error
 PROJECT="$(basename "$PWD")"

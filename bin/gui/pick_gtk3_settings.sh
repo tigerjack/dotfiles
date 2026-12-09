@@ -1,21 +1,5 @@
 #!/bin/bash - 
-#===============================================================================
-#
-#          FILE: pick_gtk3_settings.sh
-# 
-#         USAGE: ./pick_gtk3_settings.sh 
-# 
-#   DESCRIPTION: 
-# 
-#       OPTIONS: ---
-#  REQUIREMENTS: ---
-#          BUGS: ---
-#         NOTES: ---
-#        AUTHOR: YOUR NAME (), 
-#  ORGANIZATION: 
-#       CREATED: 11/04/2020 12:46
-#      REVISION:  ---
-#===============================================================================
+# Copy settings from gtk-3.0/settings.ini into gsettings (org.gnome.desktop.interface).
 
 set -o nounset                              # Treat unset variables as an error
 # usage: import-gsettings <gsettings key>:<settings.ini key> <gsettings key>:<settings.ini key> ...
