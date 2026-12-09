@@ -10,7 +10,9 @@
       "Edit(./.claude/settings.json)",
       "Edit(./.claude/settings.local.json)",
       "Edit(~/.claude/settings.json)",
-      "Edit(~/.claude/settings.local.json)"
+      "Edit(~/.claude/settings.local.json)",
+      "Edit(~/.config/claude/settings.json)",
+      "Edit(~/.config/claude/settings.local.json)"
     ]
   },
   "model": "opus",
@@ -23,6 +25,11 @@
     "allowUnsandboxedCommands": false
   },
   "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
   "theme": "auto",
   "agentPushNotifEnabled": true,
   "autoMode": {
@@ -32,10 +39,5 @@
       "**Primary use of Claude Code**: software development",
       "**Org-specific CLIs**: None configured"
     ]
-  },
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "xhigh"
-    }
   }
 }
