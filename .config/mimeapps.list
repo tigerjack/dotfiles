@@ -31,6 +31,7 @@ application/pdf=org.pwmt.zathura.desktop
 x-scheme-handler/mailto=org.mozilla.Thunderbird.desktop
 x-scheme-handler/sgnl=signal.desktop
 x-scheme-handler/signalcaptcha=signal.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop
 
 [Added Associations]
 x-scheme-handler/http=firefox.desktop;
@@ -70,6 +71,7 @@ application/rss+xml=userapp-Thunderbird-CNUDX0.desktop;
 application/x-extension-rss=userapp-Thunderbird-CNUDX0.desktop;
 text/x-c++hdr=gvim.desktop;
 text/plain=featherpad.desktop;leafpad.desktop;
+x-scheme-handler/web+msteams=teams-for-linux.desktop;
 
 [Removed Associations]
 text/org=vim.desktop;
