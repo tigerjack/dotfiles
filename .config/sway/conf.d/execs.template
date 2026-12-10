@@ -3,14 +3,13 @@
 # resumed. It will also lock your screen before your computer goes to sleep.
 # https://www.reddit.com/r/swaywm/comments/afu6cd/how_to_turn_off_the_screen_after_locking_with/
 set $locker 'swaylock -f -e -c 1d2021 --inside-color 000000b3 -s fill -i ~/.cache/lockscreen'
-exec swayidle \
-    timeout 300 'swaymsg "output * dpms off"' \
-    timeout 600 $locker \
-    timeout 15 'if pgrep -x swaylock; then swaymsg "output * dpms off"; fi' \
-    resume 'swaymsg "output * dpms on"' \
-    before-sleep $locker
-
-exec swayidle lock $locker
+exec swayidle -w \
+    timeout 300 $locker \
+    timeout 330 'swaymsg "output * power off"' \
+        resume 'swaymsg "output * power on"' \
+    before-sleep $locker \
+    lock $locker \
+    after-resume 'swaymsg "output * power on"'
 
 # wifi tray
 exec nm-applet --indicator >$MDIR_LOGS/sway/nm_applet.log 2>&1
