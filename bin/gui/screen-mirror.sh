@@ -103,7 +103,13 @@ rm -f "$FIFO"
 mkfifo -m 600 "$FIFO"
 exec 3<>"$FIFO"
 
-wl-mirror -S --title "$TITLE" --fullscreen-output "$OUTPUT" "$@" "$SOURCE" <&3 3>&- &
+#
+# --backend screencopy-dmabuf: wl-mirror <= 0.18.5 picks extcopy-dmabuf by
+# default, which segfaults if the capture is restarted while its DMA-BUF is
+# still being allocated (fixed upstream in 964d19ed, not yet released).
+# Put "-- --backend auto" on the command line to go back to the default.
+wl-mirror -S --title "$TITLE" --fullscreen-output "$OUTPUT" \
+  --backend screencopy-dmabuf "$@" "$SOURCE" <&3 3>&- &
 pid=$!
 echo "$pid" > "$PIDFILE"
 
